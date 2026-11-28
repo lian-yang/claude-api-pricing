@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="Jj22tqGo-pl9SeQwHSe4v5Hwzucg1_tb4j_OhgN8BTA">
+<title>Tripo AI Pricing: Studio Plans, Credits per 3D Model and API Cost (2026)</title>
+<meta name="description" content="Tripo Studio lists Pro at $20/mo billed annually for 3,000 credits; an HD model is 15 credits. The Tripo API is pay-as-you-go at 1 credit = $0.01. Per-model math, add-ons and a calculator.">
+<link rel="canonical" href="https://claude-api-pricing.vercel.app/tripo-ai-pricing">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Tripo AI Pricing — Studio Plans, Credits per Model and API Rates">
+<meta property="og:description" content="Tripo Studio Pro is $20/mo billed annually for 3,000 credits, about 10¢ per HD model. The API costs $0.01 per credit. Tables and a calculator. Rates verified Nov 28, 2026.">
+<meta property="og:url" content="https://claude-api-pricing.vercel.app/tripo-ai-pricing">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧮</text></svg>">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How much does Tripo AI cost per month?","acceptedAnswer":{"@type":"Answer","text":"Tripo Studio lists Pro at $20 a month billed annually as $240 a year, Max at $90 a month billed annually as $1,080 a year, and Team at $44 per seat a month billed annually ($110 per seat billed monthly). The Free plan is $0 with 200 monthly credits. The pricing page's toggle reads 'Annually 60% off'; the monthly-billing prices for Pro and Max did not render in the copy we captured, so check the toggle."}},
+{"@type":"Question","name":"How many credits is a Tripo model?","acceptedAnswer":{"@type":"Answer","text":"Tripo's pricing page estimates about 15 credits per model: Pro's 3,000 monthly credits are listed as roughly 200 models. The product documentation from October 15, 2026 prices a standard HD Model (H3.1, H3.0, H2.5) at 15 credits per generation, the H3.5 Preview at 30, Smart Mesh P1.0 at 35 and Smart Mesh P2.0 at 100, with Smart UV, rigging and animation at 20 credits each on top."}},
+{"@type":"Question","name":"How much does the Tripo API cost?","acceptedAnswer":{"@type":"Answer","text":"The Tripo API is pay-as-you-go with 1 credit = $0.01 USD. Text to 3D costs 10 credits ($0.10) without texture or 20 ($0.20) with standard texture; Image to 3D and Multiview to 3D cost 20 or 30 credits ($0.20–$0.30). Add-ons stack on top: HD texture +10, 8K ultra texture +20, HD geometry +20, quad mesh +5, smart low-poly +10, generated parts +20. Auto Rig is 25 credits and Animation Retarget 10 credits per animation. Credits start at $1 for 100."}},
+{"@type":"Question","name":"Are Tripo Studio credits and API credits the same?","acceptedAnswer":{"@type":"Answer","text":"They are priced differently. Studio subscriptions include monthly credits at an effective rate of about $0.0067 each on Pro billed annually ($20 for 3,000), while the API is sold separately as pay-as-you-go credits at $0.01 each. Tripo's own FAQ asks whether a Studio subscription can be used for the API; we could not see the answer in our capture, so do not assume Studio credits pay for API calls."}},
+{"@type":"Question","name":"Is Tripo AI free for commercial use?","acceptedAnswer":{"@type":"Answer","text":"Not on the Free plan. It includes 200 monthly credits but models are public and non-commercial; the product documentation adds that outputs need attribution and the IP belongs to Tripo. Paid plans include private models with commercial use rights, and the user owns output when the model is set to private."}},
+{"@type":"Question","name":"Do Tripo credits expire, and are failed generations charged?","acceptedAnswer":{"@type":"Answer","text":"Monthly credits reset on each billing cycle, while purchased credits do not expire. Failed generations are not charged. Credit packs run from $10 for 1,000 credits to $1,000 for 130,000 credits, and new users get 50% off the first month."}}]}
+</script>
+
+  <meta property="og:site_name" content="Claude API Pricing">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Claude API Pricing", "url": "https://claude-api-pricing.vercel.app/"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Claude API Pricing", "url": "https://claude-api-pricing.vercel.app/", "logo": "https://claude-api-pricing.vercel.app/favicon.svg", "description": "Claude API Pricing — tools and guides by Claude API Pricing."}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="logo" href="/">Claude API<span>Pricing</span></a><nav class="top"><a href="/#calculator">Calculator</a><a href="/#api-prices">Claude Prices</a><a href="/claude-fable-5-2-pricing">Fable 5.2</a><a href="/claude-code-pricing">Claude Code</a><a href="/claude-api-effort">Effort</a><a href="/deepseek-search-api-pricing">Search API</a><a href="/deepseek-v4-pricing">DeepSeek V4</a><a href="/kling-3-0-pricing">Kling 3.0</a><a href="/heygen-avatar-6-pricing">HeyGen Avatar 6</a><a href="/meshy-ai-pricing">Meshy</a><a href="/tripo-ai-pricing">Tripo</a><a href="/gemini-4-argon-pricing">Gemini 4</a><a href="/gemini-4-hydrogen-pricing">Hydrogen</a><a href="/gemini-4-argon-vs-opus-5-5">Argon vs Opus</a><a href="/gemini-4-carbon-vs-opus-5-5">Carbon vs Opus</a><a href="/gpt-5-6-pricing">GPT-5.6</a><a href="/gpt-6-1-sol-vs-astra">Sol vs Astra</a><a href="/gpt-6-1-terra-pricing">Terra</a><a href="/gpt-6-1-sol-vs-opus-5-5">Sol vs Opus</a><a href="/kimi-k3-pricing">Kimi K3</a><a href="/qwen-3-8-pricing">Qwen 3.8</a><a href="/qwen4-max-pricing">Qwen4 Max</a><a href="/hy4-flash-pricing">Hy4 flash</a><a href="/inkling-2-small-pricing">Inkling 2 Small</a><a href="/liquid-d1-2-pricing">Liquid d1.2</a><a href="/muse-spark-vs-claude-app">Muse Spark</a><a href="/muse-spark-pricing">Muse Pricing</a><a href="/voxtral-api-pricing">Voxtral API</a><a href="/grok-voice-3-pricing">Grok Voice</a><a href="/gemini-decision-1-pricing">Decision 1</a><a href="#faq">FAQ</a><a href="/claude-token-calculator">Token Calc</a></nav></div></header>
+
+<div class="hero"><div class="wrap">
+  <div class="badge">Rates verified · Nov 28, 2026</div>
+  <h1>Tripo AI pricing — Studio plans, credits per 3D model and API rates</h1>
+  <p class="sub">Tripo has two price tags. Studio sells monthly credits — Pro is <b>$20 a month billed annually for 3,000 credits</b>, about 10¢ per standard HD model. The API is pay-as-you-go at a flat <b>1 credit = $0.01</b>, where a text-to-3D or image-to-3D call costs $0.10–$0.30.</p>
+</div></div>
+
+<section class="prose"><div class="wrap">
+  <h2>Tripo Studio plans: price and credits</h2>
+  <div class="tbl"><table>
+    <tr><th>Plan</th><th>Billed annually</th><th>Billed monthly</th><th>Credits / month</th><th>Concurrent tasks</th><th>Models (Tripo's estimate)</th></tr>
+    <tr><td>Free</td><td>$0</td><td>$0</td><td>200</td><td>1</td><td>≈ 13</td></tr>
+    <tr><td>Pro</td><td>$20/mo ($240/yr)</td><td>see note below</td><td>3,000</td><td>10</td><td>≈ 200 ($0.16 per model)</td></tr>
+    <tr><td>Max</td><td>$90/mo ($1,080/yr)</td><td>see note below</td><td>25,000</td><td>100</td><td>≈ 1,660 ($0.09 per model)</td></tr>
+    <tr><td>Team</td><td>$44/mo per seat ($1,584/yr)</td><td>$110/mo per seat</td><td>90,000 shared</td><td>200</td><td>≈ 6,000</td></tr>
+  </table></div>
+  <p class="hint">Per <a rel="nofollow" href="https://www.tripo3d.ai/pricing">Tripo's pricing page</a> on November 28, 2026, with its "Annually 60% off" toggle selected. Free-plan models are public and non-commercial, with 15 exports and one day of edit history; Pro adds private models, commercial use, 7-day history and unlimited retries; Max adds permanent history and unlimited 8K textures. Team's 90,000 credits are shared across seats.</p>
+
+  <h3>Annual vs monthly billing — and why two Tripo pages disagree</h3>
+  <p>The pricing page's toggle reads "Annually 60% off", and the Team plan shows both numbers: $110 per seat billed monthly against $44 billed annually. For Pro and Max the monthly-billing figure did not render in the copy we captured — the comparison table repeated the yearly number — so check the toggle on the live page before assuming a monthly price. Tripo's <a rel="nofollow" href="https://www.tripo3d.ai/product-doc/getting-started/pricing-credits">product documentation</a>, published October 15, 2026, lists an older sheet that no longer matches: a $5 Starter plan with 750 credits, Professional at $13 a month billed annually or $20 monthly, Max at $45 or $90, and Team at $55 per seat. Treat the live pricing page as current.</p>
+
+  <h2>Credit packs and the per-credit rate</h2>
+  <p>Studio sells one-time credit packs alongside subscriptions. The bonus credits push the rate down as the pack grows:</p>
+  <div class="tbl"><table>
+    <tr><th>Pack</th><th>Credits</th><th>Per credit</th><th>15-credit HD model</th></tr>
+    <tr><td>$10</td><td>1,000</td><td>$0.0100</td><td>$0.15</td></tr>
+    <tr><td>$100</td><td>12,000 (10,000 + 2,000)</td><td>$0.0083</td><td>$0.13</td></tr>
+    <tr><td>$500</td><td>62,000 (50,000 + 12,000)</td><td>$0.0081</td><td>$0.12</td></tr>
+    <tr><td>$1,000</td><td>130,000 (100,000 + 30,000)</td><td>$0.0077</td><td>$0.12</td></tr>
+  </table></div>
+  <p class="hint">Purchased credits do not expire; monthly plan credits reset each billing cycle. New users get 50% off the first month of a subscription.</p>
+
+  <h2>What a model costs in credits</h2>
+  <p>Studio prices by task type <cite><a rel="nofollow" href="https://www.tripo3d.ai/product-doc/getting-started/pricing-credits">per the pricing &amp; credits documentation</a></cite> (October 15, 2026):</p>
+  <div class="tbl"><table>
+    <tr><th>Task (Studio)</th><th>Credits</th></tr>
+    <tr><td><b>HD Model — H3.1, H3.0, H2.5</b></td><td><b>15 per generation</b></td></tr>
+    <tr><td>HD Model — H3.5 Preview</td><td>30 per generation</td></tr>
+    <tr><td>Smart Mesh P1.0</td><td>35 per generation</td></tr>
+    <tr><td>Smart Mesh P2.0</td><td>100 per generation</td></tr>
+    <tr><td>Smart UV</td><td>20 per unwrap</td></tr>
+    <tr><td>Rigging</td><td>20 per model</td></tr>
+    <tr><td>Animation — Text to Animation</td><td>20 per model</td></tr>
+    <tr><td>Segmentation</td><td>40 per model</td></tr>
+    <tr><td>Retopology — normal · Smart Mesh P1.0</td><td>10 (quads) / 5 (triangle) · 40 / 35</td></tr>
+    <tr><td>4K Upscale</td><td>10 per image</td></tr>
+  </table></div>
+  <p class="hint">Texture, Smart UV and rigging are charged on top of the mesh, and Tripo shows the exact cost before you generate. Failed generations are not charged.</p>
+
+  <h2>Cost per model by credit source</h2>
+  <div class="tbl"><table>
+    <tr><th>Source</th><th>Per credit</th><th>HD model (15)</th><th>Smart Mesh P2.0 (100)</th><th>HD + UV + rig (55)</th></tr>
+    <tr><td>Pro, billed annually ($20 / 3,000)</td><td>$0.0067</td><td>$0.10</td><td>$0.67</td><td>$0.37</td></tr>
+    <tr><td>Max, billed annually ($90 / 25,000)</td><td>$0.0036</td><td>$0.05</td><td>$0.36</td><td>$0.20</td></tr>
+    <tr><td>Team, per seat annually ($44 / 30,000)</td><td>$0.0015</td><td>$0.02</td><td>$0.15</td><td>$0.08</td></tr>
+    <tr><td>Credit pack, $10</td><td>$0.0100</td><td>$0.15</td><td>$1.00</td><td>$0.55</td></tr>
+    <tr><td>Tripo API (pay-as-you-go)</td><td>$0.0100</td><td>—</td><td>—</td><td>—</td></tr>
+  </table></div>
+  <p class="hint">Team's per-seat split (30,000 of the 90,000 shared credits for $44) follows the product documentation, which describes a three-seat minimum. The API row is flat-priced and shown for scale only — API tasks have their own credit table below.</p>
+  <div class="verdict api"><b>Where the money goes:</b> the subscription is the cheap side. Pro's annual rate makes a standard HD model about a dime, and Max halves that again. The API bills every credit at a flat cent — 1.5× Pro's annual rate and nearly 3× Max's — so a textured API model ($0.20–$0.30) costs two to three times a Studio HD model. That premium buys programmatic access: webhooks, per-task concurrency quotas and multi-format output.</div>
+
+  <h2>Tripo cost calculator</h2>
+  <div class="calc" id="calc">
+    <div class="calc-inputs">
+      <label>Credit source
+        <select id="source">
+          <option value="pro" selected>Pro, billed annually — $20/mo, 3,000 credits</option>
+          <option value="max">Max, billed annually — $90/mo, 25,000 credits</option>
+          <option value="team">Team, per seat billed annually — $44/mo, 30,000 credits</option>
+          <option value="pack10">Credit pack — $10 for 1,000 credits</option>
+          <option value="pack100">Credit pack — $100 for 12,000 credits</option>
+          <option value="pack1000">Credit pack — $1,000 for 130,000 credits</option>
+        </select>
+      </label>
+      <label>Task
+        <select id="task">
+          <option value="hd" selected>HD Model — 15 credits</option>
+          <option value="h35">HD Model H3.5 Preview — 30 credits</option>
+          <option value="p1">Smart Mesh P1.0 — 35 credits</option>
+          <option value="p2">Smart Mesh P2.0 — 100 credits</option>
+          <option value="hduv">HD Model + Smart UV + Rigging — 55 credits</option>
+        </select>
+      </label>
+      <label>Models per month <output id="countVal">20</output>
+        <input type="range" id="count" min="1" max="300" step="1" value="20">
+      </label>
+    </div>
+    <div class="calc-out">
+      <div class="verdict" id="calcOut">…</div>
+      <p class="hint">Priced at list rates before the new-user first-month discount. Texturing, animation and segmentation are separate tasks and add credits.</p>
+    </div>
+  </div>
+
+  <h2>Tripo API pricing: cost per request</h2>
+  <p>The API is pay-as-you-go — <b>1 credit = $0.01 USD</b>, 100 credits for $1, also available through AWS Marketplace — <cite><a rel="nofollow" href="https://developers.tripo3d.ai/en/pricing">per the developer pricing page</a></cite>:</p>
+  <div class="tbl"><table>
+    <tr><th>API task</th><th>No texture</th><th>Standard texture</th></tr>
+    <tr><td>Text to 3D</td><td>10 credits · $0.10</td><td>20 credits · $0.20</td></tr>
+    <tr><td>Image to 3D</td><td>20 credits · $0.20</td><td>30 credits · $0.30</td></tr>
+    <tr><td>Multiview to 3D</td><td>20 credits · $0.20</td><td>30 credits · $0.30</td></tr>
+  </table></div>
+  <div class="tbl"><table>
+    <tr><th>Add-on (stacked on the base)</th><th>Credits</th><th>Other API work</th><th>Credits</th></tr>
+    <tr><td>HD Texture</td><td>+10 · $0.10</td><td>Auto Rig</td><td>25 · $0.25</td></tr>
+    <tr><td>8K Ultra Texture</td><td>+20 · $0.20</td><td>Animation Retarget</td><td>10 per animation · $0.10</td></tr>
+    <tr><td>HD Geometry Quality</td><td>+20 · $0.20</td><td>Rig Check</td><td>Free</td></tr>
+    <tr><td>Quad Mesh</td><td>+5 · $0.05</td><td>Texture</td><td>10–30 · $0.10–$0.30</td></tr>
+    <tr><td>Smart Low-poly</td><td>+10 · $0.10</td><td>Format Convert</td><td>5–10 · $0.05–$0.10</td></tr>
+    <tr><td>Generate Parts</td><td>+20 · $0.20</td><td>Retopology</td><td>10–40 · $0.10–$0.40</td></tr>
+    <tr><td>—</td><td>—</td><td>Segmentation &amp; Completion</td><td>30–50 · $0.30–$0.50</td></tr>
+  </table></div>
+  <p class="hint">Setting any advanced convert option (such as quad topology, face limit, texture size, pivot or scale) bills that request at 10 credits. Image generation runs 5 credits for seedream_v5/v4 or banana at up to 1K, 10–15 for banana2 and the chat_image_2.x models, and up to 50 at the highest quality tiers; Image to Multiview is 10 credits and Edit Multiview 5 per edited image.</p>
+
+  <h3>Studio credits vs API credits</h3>
+  <p>They are priced differently. A Studio subscription bundles monthly credits at about $0.0067 each on Pro billed annually; the API bills each credit at $0.01 and is bought separately on the developer platform. Tripo's developer FAQ includes the question "If I have a Tripo Studio subscription, can I use the API service?" but the answer was not visible in our capture — don't plan a pipeline on Studio credits until you confirm it in your own account.</p>
+
+  <h3>How Tripo compares with Meshy</h3>
+  <ul>
+    <li><a href="/meshy-ai-pricing">Meshy's API</a> also charges 30 credits for Image to 3D with 2K textures, but credits there follow your plan rate — $0.60 at Pro's monthly rate, $0.48 billed yearly. Tripo's flat cent makes the same call $0.30.</li>
+    <li>For hand-made models the gap narrows: Meshy's standard textured model is 30–35 credits (about $0.48–$0.70 on Pro), against Tripo's 15-credit HD model at about $0.10 on Pro billed annually. Meshy's cheaper lines — Meshy 6 Lite at 20 credits, Smart Topology at 15 with texture — land at $0.30–$0.40 on monthly billing and $0.24–$0.32 billed yearly.</li>
+    <li>Both refund failed generations. Meshy draws API calls from the same plan balance; Tripo sells the API separately at a flat rate, so its API cost doesn't depend on which subscription you hold.</li>
+  </ul>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How much does Tripo AI cost per month?</summary><div class="a">Tripo Studio lists Pro at $20 a month billed annually as $240 a year, Max at $90 a month billed annually as $1,080 a year, and Team at $44 per seat a month billed annually ($110 per seat billed monthly). Free is $0 with 200 monthly credits. The pricing page's toggle reads "Annually 60% off"; the monthly-billing prices for Pro and Max did not render in the copy we captured, so check the toggle.</div></details>
+    <details><summary>How many credits is a Tripo model?</summary><div class="a">About 15: Pro's 3,000 monthly credits are listed as roughly 200 models. The product documentation from October 15, 2026 prices a standard HD Model at 15 credits per generation, the H3.5 Preview at 30, Smart Mesh P1.0 at 35 and Smart Mesh P2.0 at 100, with Smart UV, rigging and animation at 20 credits each on top.</div></details>
+    <details><summary>How much does the Tripo API cost?</summary><div class="a">Pay-as-you-go at 1 credit = $0.01. Text to 3D is 10 credits ($0.10) without texture or 20 ($0.20) with standard texture; Image to 3D and Multiview to 3D are 20 or 30 credits ($0.20–$0.30). Add-ons stack on top — HD texture +10, 8K ultra texture +20, HD geometry +20, quad mesh +5, smart low-poly +10, generated parts +20. Auto Rig is 25 credits, Animation Retarget 10 per animation.</div></details>
+    <details><summary>Are Tripo Studio credits and API credits the same?</summary><div class="a">They are priced differently. Studio's Pro plan works out to about $0.0067 per credit billed annually; the API is sold separately at $0.01 per credit. Tripo's FAQ asks whether a Studio subscription can be used for the API, but we could not see the answer in our capture, so don't assume Studio credits pay for API calls.</div></details>
+    <details><summary>Is Tripo AI free for commercial use?</summary><div class="a">Not on the Free plan: 200 monthly credits, public models and non-commercial use only, with attribution and IP belonging to Tripo per the product documentation. Paid plans include private models with commercial rights, and you own output when the model is set to private.</div></details>
+    <details><summary>Do Tripo credits expire, and are failed generations charged?</summary><div class="a">Monthly credits reset on each billing cycle; purchased credits do not expire. Failed generations are not charged. Credit packs run from $10 for 1,000 credits to $1,000 for 130,000, and new users get 50% off the first month.</div></details>
+  </div>
+
+  <p class="hint">Related: <a href="/meshy-ai-pricing">Meshy AI pricing</a> · <a href="/kling-3-0-pricing">Kling 3.0 pricing</a> · <a href="/heygen-avatar-6-pricing">HeyGen Avatar 6 pricing</a> · <a href="/#calculator">Claude API vs subscription calculator</a></p>
+</div></section>
+
+<footer class="site"><div class="wrap">
+  <div>© 2026 Claude API Pricing — independent pricing guides. Not affiliated with Tripo. Studio prices from Tripo's pricing page and product documentation, API rates from Tripo's developer pricing page, checked November 28, 2026 — verify current rates on <a rel="nofollow" href="https://www.tripo3d.ai/pricing">Tripo's pricing page</a> and <a rel="nofollow" href="https://developers.tripo3d.ai/en/pricing">API pricing page</a>.</div>
+</div></footer>
+<script>
+(function(){
+  var SOURCES = {
+    pro:{name:'Pro billed annually', rate:20/3000, credits:3000, monthly:true},
+    max:{name:'Max billed annually', rate:90/25000, credits:25000, monthly:true},
+    team:{name:'Team per seat billed annually', rate:44/30000, credits:30000, monthly:true},
+    pack10:{name:'$10 credit pack', rate:10/1000, credits:1000, monthly:false},
+    pack100:{name:'$100 credit pack', rate:100/12000, credits:12000, monthly:false},
+    pack1000:{name:'$1,000 credit pack', rate:1000/130000, credits:130000, monthly:false}
+  };
+  var TASKS = {
+    hd:{name:'HD Model', cr:15},
+    h35:{name:'HD Model H3.5 Preview', cr:30},
+    p1:{name:'Smart Mesh P1.0', cr:35},
+    p2:{name:'Smart Mesh P2.0', cr:100},
+    hduv:{name:'HD Model + Smart UV + Rigging', cr:55}
+  };
+  var source=document.getElementById('source'),
+      task=document.getElementById('task'),
+      count=document.getElementById('count'),
+      countVal=document.getElementById('countVal'),
+      out=document.getElementById('calcOut');
+  function money(n){ return '$' + (Math.round(n*100)/100).toFixed(2); }
+  function calc(){
+    var s = SOURCES[source.value], t = TASKS[task.value];
+    var n = parseInt(count.value, 10);
+    countVal.textContent = n;
+    var credits = t.cr * n;
+    var cost = credits * s.rate;
+    var per = t.cr * s.rate;
+    var share = Math.round(100 * credits / s.credits);
+    var fit = credits <= s.credits
+      ? share + '% of the ' + s.credits.toLocaleString() + ' credits'
+      : 'over the ' + s.credits.toLocaleString() + ' credits by ' + (credits - s.credits).toLocaleString() + ' (' + share + '%)';
+    out.innerHTML = '<b>' + n + ' × ' + t.name + '</b> = ' + credits.toLocaleString() + ' credits &nbsp;·&nbsp; <b>' + money(cost) +
+      '</b> on ' + s.name + ' &nbsp;·&nbsp; ' + money(per) + ' per model &nbsp;·&nbsp; ' + fit + ' &nbsp;·&nbsp; this source covers about ' +
+      Math.floor(s.credits / t.cr).toLocaleString() + ' such models.';
+  }
+  source.addEventListener('change', calc);
+  task.addEventListener('change', calc);
+  count.addEventListener('input', calc);
+  calc();
+})();
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

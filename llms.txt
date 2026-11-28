@@ -170,3 +170,15 @@
   20 cr/min Turbo and 40 cr/min Pro at 720p/1080p, 35/58 cr/min at 2K; plans Creator $29/600cr, Pro from $49/1,000cr,
   Business $149/1,500cr with $0.05/credit top-ups; at the marginal rate credits render the same video ~3x cheaper
   than the API ($1.00 vs $3.00/min Turbo, $2.00 vs $6.00/min Pro). Verified Nov 18 2026.
+
+- [/meshy-ai-pricing](https://claude-api-pricing.vercel.app/meshy-ai-pricing): Meshy AI (AI 3D model generator) cost —
+  USD list Pro $20/mo for 1,000 credits, Premium $40/3,000, Ultra $100/8,000 ($192/$384/$960 a year billed yearly);
+  a full textured model costs 30 credits on Meshy 6, 35 on Meshy 7, 20 on Meshy 6 Lite (model stage 25/20/10 + texture 10;
+  8K texture 15); the API uses the same credits per request (Image to 3D with 2K textures = 30). Black Friday Nov 23–Dec 2 2026:
+  yearly plans up to 50% off. Credit rates from Meshy's help center and API docs verified Nov 28 2026; USD plan prices are a
+  third-party capture of Meshy's US page (Oct 27 2026), Meshy showed EUR €19/€38/€95 on Nov 28.
+- [/tripo-ai-pricing](https://claude-api-pricing.vercel.app/tripo-ai-pricing): Tripo AI (Tripo Studio + Tripo API) cost —
+  Studio Pro $20/mo billed annually ($240/yr) for 3,000 credits, Max $90/mo ($1,080/yr) for 25,000, Team $44/seat/mo
+  annually vs $110 monthly; standard HD model ≈ 15 credits in Studio (H3.5 Preview 30, Smart Mesh P2.0 100). The API is
+  pay-as-you-go at 1 credit = $0.01: Text to 3D 10/20 credits ($0.10/$0.20), Image to 3D 20/30 ($0.20/$0.30), Auto Rig 25.
+  Tripo's pricing page and its Oct 15 2026 product doc disagree on annual prices; page used as current. Verified Nov 28 2026.
