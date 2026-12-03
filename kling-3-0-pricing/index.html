@@ -4,25 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="Jj22tqGo-pl9SeQwHSe4v5Hwzucg1_tb4j_OhgN8BTA">
-<title>Kling 3.0 Pricing: Plans, Credits & Cost per Video (2026)</title>
-<meta name="description" content="How much Kling 3.0 costs: plan prices from $6.99, credit rates (6–12 credits/second), real cost per 5-second video, free-tier reality, and Kling 1.5 vs 2.6 vs 3.0 upgrade math.">
+<title>Kling AI Pricing: Plans and Kling 3.0 Credits (2026)</title>
+<meta name="description" content="Understand Kling AI plans and Kling VIDEO 3.0 credit rates by resolution and audio. See cost examples and check current pricing before you buy.">
 <link rel="canonical" href="https://claude-api-pricing.vercel.app/kling-3-0-pricing">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Kling 3.0 Pricing — Plans, Credits & Cost per Video">
-<meta property="og:description" content="Kling 3.0 costs explained: Standard $6.99 first month, per-second credit rates, real cost per 5-second video, and free-tier reality. Updated Oct 2026.">
+<meta property="og:title" content="Kling AI Pricing — Plans and Kling 3.0 Credits">
+<meta property="og:description" content="Kling AI plan references and Kling VIDEO 3.0 credit rates, with examples and links to official sources.">
 <meta property="og:url" content="https://claude-api-pricing.vercel.app/kling-3-0-pricing">
 <link rel="stylesheet" href="/style.css">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧮</text></svg>">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"How much does Kling 3.0 cost?","acceptedAnswer":{"@type":"Answer","text":"Kling 3.0 bills per second of video through credits: about 6 credits per second at 720p without audio and about 12 credits per second at 1080p with native audio. At the standard rate of roughly $1 per 66 credits, a 5-second 720p clip (~45 credits) costs about $0.68 — less on discounted subscription plans."}},
-{"@type":"Question","name":"What does the Kling AI subscription cost?","acceptedAnswer":{"@type":"Answer","text":"On kling.ai, the Standard plan is $6.99 for the first month (then about $8.80/month) with 660 credits; Pro is about $25.99/month with roughly 3,000 credits; higher tiers reach about 4,500 credits per month with 1080p output, audio sync, permanent storage and commercial rights. First-purchase discounts apply once and monthly plans can be canceled anytime."}},
-{"@type":"Question","name":"Is Kling 3.0 free to use?","acceptedAnswer":{"@type":"Answer","text":"There is no unlimited free tier. Kling gives new users free trial credits and occasional promo credits, and 3.0 generations draw from that same credit pool at normal rates — enough for a few short test clips, not for regular production. Heavy use needs a subscription or pay-as-you-go credits."}},
-{"@type":"Question","name":"Is Kling 3.0 cheaper via third-party APIs?","acceptedAnswer":{"@type":"Answer","text":"It can be. API aggregators like kie.ai advertise running Kling 3.0 at per-video rates that undercut app credit pricing for bulk jobs, and developer platforms package it with their own pricing. For a few videos the app is simpler; for pipelines, compare API rates against your effective per-credit subscription cost."}},
-{"@type":"Question","name":"Kling 1.5 vs 3.0 — what actually changed?","acceptedAnswer":{"@type":"Answer","text":"Kling 3.0 adds native audio generation, 4K-class output, multi-shot generation and much better motion realism and prompt adherence. Kling 1.5 is the legacy generation — 1080p, weakest at complex scenes and camera work — but bills at the cheapest legacy credit rates. Silent simple clips still work on 1.5; audience-facing output benefits from 3.0."}},
-{"@type":"Question","name":"Kling 2.6 vs 3.0 — which should I use?","acceptedAnswer":{"@type":"Answer","text":"Kling 2.6 is the cost/quality sweet spot for silent clips at volume; Kling 3.0 is the flagship with synced native audio, multi-shot and top realism. A 3.0 clip at 1080p with audio typically draws roughly 2–5x the credits of a 2.x-era equivalent, so upgrade when audio or flagship realism is the deliverable."}},
-{"@type":"Question","name":"Kling 3 vs Kling 3 Omni — what's the difference?","acceptedAnswer":{"@type":"Answer","text":"Kling 3 Omni builds on the standard 3.0 model with stronger reference workflows — multiple reference images for consistent characters and scenes across shots — plus native audio tooling. Standard Kling 3.0 is the base flagship; Omni targets character-driven, reference-based production."}}]}
-</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many credits does a Kling VIDEO 3.0 video cost?","acceptedAnswer":{"@type":"Answer","text":"The official VIDEO 3.0 user guide lists 6 credits per second for 720p without native audio and 12 credits per second for 1080p with native audio. At those rates, five seconds costs 30 or 60 credits respectively. Check the generation screen for the current charge."}},{"@type":"Question","name":"Is there a free Kling AI plan?","acceptedAnswer":{"@type":"Answer","text":"Kling's July 2026 credit guide lists a Basic plan at no monthly charge with no monthly credits. Trial or promotional credits and feature access may vary; check the current offer in your account."}},{"@type":"Question","name":"Are Kling app credits the same as API prices?","acceptedAnswer":{"@type":"Answer","text":"No. This page describes credits in the consumer app. API providers bill separately and can have different rates, feature availability and payment terms."}}]}</script>
 
   <meta property="og:site_name" content="Claude API Pricing">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Claude API Pricing", "url": "https://claude-api-pricing.vercel.app/"}</script>
@@ -32,71 +23,58 @@
 <header class="site"><div class="wrap"><a class="logo" href="/">Claude API<span>Pricing</span></a><nav class="top"><a href="/#calculator">Calculator</a><a href="/#api-prices">Claude Prices</a><a href="/claude-code-pricing">Claude Code</a><a href="/deepseek-search-api-pricing">Search API</a><a href="/deepseek-v4-pricing">DeepSeek V4</a><a href="/deepseek-v4-vs-claude-opus">V4 vs Opus</a><a href="/kling-3-0-pricing">Kling 3.0</a><a href="/gemini-4-argon-pricing">Gemini 4</a><a href="/gemini-4-argon-vs-opus-5-5">Argon vs Opus</a><a href="/gpt-5-6-pricing">GPT-5.6</a><a href="/kimi-k3-pricing">Kimi K3</a><a href="/qwen-3-8-pricing">Qwen 3.8</a><a href="/muse-spark-vs-claude-app">Muse Spark</a><a href="/muse-spark-pricing">Muse Pricing</a><a href="/claude-token-calculator">Token Calc</a></nav></div></header>
 
 <div class="hero"><div class="wrap">
-  <div class="badge">Credit rates verified · Oct 14, 2026</div>
-  <h1>Kling 3.0 pricing — plans, credits and real cost per video</h1>
-  <p class="sub">Kling 3.0 doesn't have a per-video price — it bills <b>per second, in credits</b>. Here's what that means for a 5-second clip, which plan actually fits your volume, and the free-tier reality.</p>
+  <div class="badge">Official source dates: February and July 2026 · Checked December 3, 2026</div>
+  <h1>Kling AI pricing: plans, credits and Kling 3.0 costs</h1>
+  <p class="sub">Compare the consumer app's plan references with the credits used by Kling VIDEO 3.0. Offers and generation rates can change: confirm the amount in your account before paying or generating.</p>
 </div></div>
 
 <section class="prose"><div class="wrap">
-  <h2>Plans on kling.ai</h2>
-  <div class="tbl"><table>
-    <tr><th>Plan</th><th>Price</th><th>Credits / month</th><th>Notes</th></tr>
-    <tr><td>Standard</td><td>$6.99 first month, then ~$8.80/mo</td><td>660</td><td>First-purchase offer applies once; cancel anytime</td></tr>
-    <tr><td>Pro</td><td>~$25.99/mo (first-purchase discount)</td><td>~3,000</td><td>Higher limits</td></tr>
-    <tr><td>Higher tiers</td><td>~$92–130/mo class</td><td>up to ~4,500</td><td>1080p, audio sync, permanent storage, commercial rights</td></tr>
+  <h2>Kling AI plans: historical official reference</h2>
+  <p class="hint">On a small screen, scroll each table sideways to see every column.</p>
+  <p>Kling's <a href="https://kling.ai/blog/kling-video-3-0-credit-cost-guide?tab=all">July 28, 2026 credit guide</a> published the following monthly offers and credit allowances. These are <strong>dated reference figures, not a verified current checkout quote</strong>; first-subscription discounts, renewal prices and availability may vary. Check the <a href="https://kling.ai/app/membership/membership-plan">current membership page</a> before buying.</p>
+  <div class="tbl" tabindex="0" role="region" aria-label="Plan prices, scroll horizontally to see all columns"><table>
+    <tr><th>Plan</th><th>Monthly offer in source</th><th>Next monthly renewal in source</th><th>Credits per month in source</th></tr>
+    <tr><td>Basic</td><td>$0</td><td>$0</td><td>No monthly credits listed</td></tr>
+    <tr><td>Standard</td><td>$6.99 first subscription</td><td>$8.80</td><td>660</td></tr>
+    <tr><td>Pro</td><td>$25.99 first subscription</td><td>$32.56</td><td>3,000</td></tr>
+    <tr><td>Premier</td><td>$64.99 first subscription</td><td>$80.96</td><td>8,000</td></tr>
+    <tr><td>Ultra</td><td>$127.99 first subscription</td><td>$159.99</td><td>26,000</td></tr>
   </table></div>
-  <p class="hint">Baseline exchange rate ≈ <b>$1 = 66 credits</b> at list price. Promotions and regional pricing vary — check kling.ai's membership page for current numbers.</p>
+  <p class="hint">The guide says prices, credits, benefits and access rules can change. Availability and the offer you see may differ by account or region. We did not verify a live checkout for this page.</p>
 
-  <h2>What Kling 3.0 costs per video</h2>
-  <p>Kling 3.0 draws <b>~6 credits per second at 720p without audio</b>, and <b>~12 credits per second at 1080p with native audio</b>. The math for common lengths:</p>
-  <div class="tbl"><table>
-    <tr><th>Clip</th><th>Credits</th><th>Cost at list (~$1/66cr)</th><th>On Standard plan ($8.80 / 660cr)</th></tr>
-    <tr><td>5 s · 720p · no audio</td><td>~45</td><td>~$0.68</td><td>~$0.60</td></tr>
-    <tr><td>10 s · 720p · no audio</td><td>~60–90</td><td>~$0.91–1.36</td><td>~$0.80–1.20</td></tr>
-    <tr><td>5 s · 1080p · with audio</td><td>~60</td><td>~$0.91</td><td>~$0.80</td></tr>
-    <tr><td>10 s · 1080p · with audio</td><td>~120</td><td>~$1.82</td><td>~$1.60</td></tr>
+  <h2>Kling VIDEO 3.0 credits per second</h2>
+  <p>The <a href="https://kling.ai/quickstart/klingai-video-3-model-user-guide">official VIDEO 3.0 model guide, published February 6, 2026</a>, lists the following consumer-app rates. It prices native audio and resolution separately; a 720p silent clip is not the same setting as a 720p clip with audio.</p>
+  <div class="tbl" tabindex="0" role="region" aria-label="Credits per second, scroll horizontally to see all columns"><table>
+    <tr><th>Resolution</th><th>Without native audio</th><th>With native audio</th></tr>
+    <tr><td>720p</td><td>6 credits / second</td><td>9 credits / second</td></tr>
+    <tr><td>1080p</td><td>8 credits / second</td><td>12 credits / second</td></tr>
   </table></div>
-  <p>Two things move the real number: <b>failed generations still burn credits</b> on many prompt types (budget for retries), and top-tier plans drop the effective per-video cost further — some breakdowns put high-volume 720p clips near <b>$0.13–0.30</b>. Third-party API resellers (kie.ai and similar) quote their own per-video rates that can undercut app credits for bulk pipelines.</p>
+  <p>The same guide lists voice tone control as an additional 2 credits per second when used. The current generation panel is the final place to check your actual charge.</p>
 
-  <h3>Is Kling 3.0 free?</h3>
-  <p>Not in any unlimited sense. The app grants <b>free trial credits</b> at signup plus occasional promo/login credits — enough for a handful of short test clips at normal credit rates. For regular use you need a plan or top-ups. If you see a "free Kling 3.0 generator" site, it's reselling API access behind ads or its own credits.</p>
-
-  <h2 id="versions">Kling 1.5 vs 2.6 vs 3.0 — is the upgrade worth the credits?</h2>
-  <p>Kling keeps older models available, so the real question isn't "what does 3.0 cost" but "what does 3.0 cost <b>over the model I'm using now</b>". The version ladder, priced:</p>
-  <div class="tbl"><table>
-    <tr><th>Model</th><th>What you get</th><th>Typical credits (5 s clip)</th><th>Best for</th></tr>
-    <tr><td>Kling 1.5</td><td>Legacy generation: 1080p, weakest at complex scenes, camera work and prompt adherence</td><td>cheapest legacy rate</td><td>Simple, short silent clips on a budget</td></tr>
-    <tr><td>Kling 2.1 Master / 2.5 Turbo</td><td>Big jump on complex scenes and camera motion; 2.5 Turbo matches 2.1 quality, faster and cheaper</td><td>~70 (2.1 Master, 1080p, community-tested)</td><td>Volume silent 1080p work</td></tr>
-    <tr><td>Kling 2.6</td><td>The cost/quality sweet spot most creators stayed on before 3.0 — strong motion and control</td><td>2.x-era rate</td><td>Production silent clips at volume</td></tr>
-    <tr><td class="win">Kling 3.0</td><td>Flagship: native audio, 4K-class output, multi-shot generation, top realism and prompt adherence</td><td>~45 (720p silent) – ~120 (10 s, 1080p + audio)</td><td>Deliverables where audio, realism or multi-shot is the point</td></tr>
-    <tr><td>Kling 3.0 Omni</td><td>3.0 plus stronger reference workflows (consistent characters/scenes from multiple images)</td><td>3.0-class rates</td><td>Character-driven and reference-based work</td></tr>
+  <h3>What does a five-second clip cost?</h3>
+  <p>These examples multiply the source's per-second rate by five. The dollar column is an <strong>illustrative credit allocation</strong> using the historical Standard renewal reference of $8.80 for 660 credits, assuming every monthly credit is used; it is not an actual charge or a current quote.</p>
+  <div class="tbl" tabindex="0" role="region" aria-label="Five-second cost examples, scroll horizontally to see all columns"><table>
+    <tr><th>Five-second VIDEO 3.0 clip</th><th>Credits</th><th>Illustration at $8.80 / 660 credits</th></tr>
+    <tr><td>720p, without native audio</td><td>30</td><td>about $0.40</td></tr>
+    <tr><td>720p, with native audio</td><td>45</td><td>about $0.60</td></tr>
+    <tr><td>1080p, without native audio</td><td>40</td><td>about $0.53</td></tr>
+    <tr><td>1080p, with native audio</td><td>60</td><td>about $0.80</td></tr>
   </table></div>
-  <div class="verdict api"><b>Upgrade math:</b> enabling 1080p + native audio roughly doubles the per-second credit rate, and against the 2.5/2.6 era a 3.0 clip with audio typically draws <b>~2–5x the credits</b>. If your output is silent and voluminous, 2.5/2.6 is still the economically rational pick; pay the 3.0 premium when synced audio, multi-shot or flagship realism is the deliverable itself.</div>
+  <p class="hint">Unused or expired credits, discounts, plan changes and additional generations can change your effective cost. The actual cost of retries or failed generations depends on Kling's current rules and the specific transaction.</p>
 
-  <h3>How that compares with other AI video</h3>
-  <ul>
-    <li>Per-second credit billing makes Kling cost scale with length — a 10-second 1080p clip costs about 4x a 5-second 720p one</li>
-    <li>Native-audio 1080p doubles the credit rate vs silent 720p, so only pay for 1080p+audio when you need both</li>
-    <li>Bulk and automated pipelines: compare the per-second credit math against API reseller rates before subscribing — heavy users often land cheaper outside the app</li>
-  </ul>
+  <h2>App credits versus API pricing</h2>
+  <p>The plan and credit references above describe Kling's consumer app, not API billing. Kling's API platform and third-party services can use different prices, billing units and feature availability. Compare each provider's current price and terms before choosing an automated workflow.</p>
 
   <h2>Frequently asked questions</h2>
   <div class="faq">
-    <details><summary>How much does Kling 3.0 cost?</summary><div class="a">Per-second in credits: ~6 credits/s at 720p (no audio), ~12 credits/s at 1080p (with audio). A 5-second 720p clip is ~45 credits ≈ $0.68 at the ~$1/66-credit list rate, less inside discounted plans.</div></details>
-    <details><summary>What are Kling's subscription plans?</summary><div class="a">Standard $6.99 first month then ~$8.80/mo (660 credits), Pro ~$25.99/mo (~3,000 credits), and higher tiers up to ~4,500 credits with 1080p, audio sync and commercial rights. Monthly plans cancel anytime.</div></details>
-    <details><summary>Is there a free tier?</summary><div class="a">Only trial/promo credits — a few short clips' worth. There's no unlimited free generation; recurring use needs a plan or credit top-ups.</div></details>
-    <details><summary>Do failed generations cost credits?</summary><div class="a">In many cases yes — moderation rejections usually don't, but failed renders on certain prompts can still draw credits. Budget ~10–20% for retries on experimental prompts.</div></details>
-    <details><summary>Kling 1.5 vs 3.0 — what actually changed?</summary><div class="a">3.0 adds native audio generation, 4K-class output, multi-shot generation and markedly better motion realism and prompt adherence. Kling 1.5 is the legacy generation: 1080p, weakest at complex scenes and camera work, but it bills at the cheapest legacy credit rates. If a clip is silent and simple, 1.5 still works; anything audience-facing benefits from 3.0.</div></details>
-    <details><summary>Kling 2.6 vs 3.0 — which should I use?</summary><div class="a">2.6 is the cost/quality sweet spot for silent clips at volume; 3.0 is the flagship with synced audio, multi-shot and top realism. Expect a 3.0 clip with 1080p + audio to draw roughly 2–5x the credits of a 2.x-era equivalent. Rule of thumb: volume-silent → 2.5/2.6; deliverable-quality with audio → 3.0.</div></details>
-    <details><summary>Kling 3 vs Kling 3 Omni — what do I pay extra for?</summary><div class="a">Omni builds on 3.0 with stronger reference workflows — feeding multiple reference images for consistent characters and scenes across shots — plus native audio tooling. Standard 3.0 is the base flagship; Omni is aimed at character-driven, reference-based production work.</div></details>
+    <details><summary>How many credits does a Kling VIDEO 3.0 video cost?</summary><div class="a">The official VIDEO 3.0 user guide lists 6 credits per second for 720p without native audio and 12 credits per second for 1080p with native audio. At those rates, five seconds costs 30 or 60 credits respectively. Check the generation screen for the current charge.</div></details>
+    <details><summary>Is there a free Kling AI plan?</summary><div class="a">Kling's July 2026 credit guide lists a Basic plan at no monthly charge with no monthly credits. Trial or promotional credits and feature access may vary; check the current offer in your account.</div></details>
+    <details><summary>Are Kling app credits the same as API prices?</summary><div class="a">No. This page describes credits in the consumer app. API providers bill separately and can have different rates, feature availability and payment terms.</div></details>
   </div>
-
   <p class="hint">Related: <a href="/deepseek-v4-pricing">DeepSeek V4 API pricing</a> · <a href="/deepseek-v4-vs-claude-opus">DeepSeek V4 vs Claude Opus</a> · <a href="/#calculator">Claude API vs subscription calculator</a></p>
 </div></section>
 
-<footer class="site"><div class="wrap">
-  <div>© 2026 Claude API Pricing — independent pricing guides. Not affiliated with Kuaishou or Kling. Credit rates collected from kling.ai public pages and pricing breakdowns on Oct 14, 2026 — verify current rates on <a rel="nofollow" href="https://kling.ai/app/membership/membership-plan">Kling's membership page</a>.</div>
-</div></footer>
+<footer class="site"><div class="wrap">© 2026 Claude API Pricing — independent pricing guides. Not affiliated with Kuaishou or Kling. Sources: <a href="https://kling.ai/quickstart/klingai-video-3-model-user-guide">Kling VIDEO 3.0 model guide</a> (February 6, 2026) and <a href="https://kling.ai/blog/kling-video-3-0-credit-cost-guide?tab=all">Kling credit guide</a> (July 28, 2026); accessed December 3, 2026. Check the <a href="https://kling.ai/app/membership/membership-plan">membership page</a> and generation panel for current rates.</div></footer>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
